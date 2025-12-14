@@ -126,7 +126,7 @@ content/
 ## ▶️ Step 7: How to Run the Script
 
 ```bash
-python ebook_to_pdf.py -u "EBOOK_URL" -n "BOOK_NAME"
+python python EbookConvertor.py --url <url_link> --name <book_name>
 ```
 
 ---
